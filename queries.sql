@@ -22,7 +22,7 @@ WHERE note is NULL ;
 
 SELECT 
     COUNT(*) AS nb_cours_publies,
-    ROUND (AVG(PRIX,2) AS moyenne_prix ),
+    ROUND(AVG(prix), 2) AS moyenne_prix,
     MIN(prix) AS prix_min,
     MAX(prix) AS prix_max,
     SUM(nombre_inscrit) AS total_inscrits,
