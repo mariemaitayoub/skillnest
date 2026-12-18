@@ -31,3 +31,12 @@ FROM courses
 WHERE statut = 'publie';
 
 
+
+SELect count(*) as cours_par_niveau , 
+from courses
+where statut = 'publié'
+group by formateur 
+having COUNT(*) >= 3; 
+
+
+
